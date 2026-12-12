@@ -148,7 +148,7 @@ Below is a detailed comparison of commercial Cloud PaaS runtimes and Enterprise-
 
 ### 🏆 Top Open-Source Repositories (Ranked by Stars)
 
-| Project | Stars | Category | Description & Key Capabilities |
+| Project | GitHub_Stars | Category | Description & Key Capabilities |
 |:---|:---|:---|:---|
 | **[Spring Boot](https://github.com/spring-projects/spring-boot)** | <a href="https://github.com/spring-projects/spring-boot/stargazers"><img src="https://img.shields.io/github/stars/spring-projects/spring-boot?style=social&color=white" alt="Spring Boot Stars"/></a> | 🌱 Microservices Framework | De facto standard Java framework with auto-configuration, Virtual Threads, AOT native image support, and Actuator observability. |
 | **[GraalVM](https://github.com/oracle/graal)** | <a href="https://github.com/oracle/graal/stargazers"><img src="https://img.shields.io/github/stars/oracle/graal?style=social&color=white" alt="GraalVM Stars"/></a> | ⚡ AOT Native Compiler | High-performance polyglot VM and Ahead-of-Time native image compiler for sub-50ms Java microservice startup. |
