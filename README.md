@@ -168,19 +168,18 @@ Below is a detailed comparison of commercial Cloud PaaS runtimes and Enterprise-
 
 ## 📈 Star History
 
-<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Native-Java-Microservices&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the Java & cloud-native community!
+Thank you for exploring **Awesome Cloud-Native Java Microservices**! 🙏 If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite Cloud-Native Java tools
+- 📢 **Sharing** it with your team and the Java & cloud-native community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
 
 ---
 
