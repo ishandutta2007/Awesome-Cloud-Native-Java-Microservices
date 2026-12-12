@@ -1,27 +1,20 @@
-# Awesome-Cloud-Native-Java-Microservices
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud-Native Java Microservices Banner" width="100%" />
+</p>
 
-## Top Cloud-Native Java Microservices Tools Ecosystem
+# 🚀 Awesome Cloud-Native Java Microservices
 
-
+## Top Cloud-Native Java Microservices Frameworks, PaaS Runtimes & Tools Ecosystem (2026)
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Java-Microservices/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Native-Java-Microservices?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Java-Microservices/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Native-Java-Microservices?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Java-Microservices/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Native-Java-Microservices?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Native-Java-Microservices/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Native-Java-Microservices?style=flat-square" alt="License"/></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -114,7 +107,7 @@ This repository tracks the modern Cloud-Native Java Microservices ecosystem acro
 
 
 
-> Enterprise Java powers over **35% of global cloud-native backend microservices** in 2026, propelled by rapid enterprise upgrades to **Java 21/25 LTS**, **Spring Boot 3.x/4.x**, **Quarkus**, **Micronaut**, and **Oracle Helidon 4**. Commercial cloud PaaS and enterprise runtime subscriptions (**Microsoft Azure**, **AWS**, **Google Cloud**, **Oracle GraalVM**, **IBM WebSphere Liberty**, **VMware Tanzu Spring**, **Red Hat Runtimes**, **Payara Enterprise**) anchor regulated production workloads, while open-source frameworks (**Spring Boot**, **Quarkus**, **Vert.x**, **Micronaut**, **Ktor**, **Open Liberty**, **Helidon**, **Testcontainers**) drive global developer velocity.
+> **Estimated Market Size & Structure:** The global cloud-native Java microservices and enterprise JVM runtime market is estimated at **$18B–$25B+ annually** (spanning cloud PaaS, commercial JDK/GraalVM subscriptions, and enterprise middleware). The sector is **moderately concentrated** at the infrastructure layer—dominated by hyperscalers (**AWS, Microsoft Azure, Google Cloud**) and major enterprise vendors (**Oracle, IBM/Red Hat, Broadcom/VMware**) while remaining **innovatively fragmented** at the developer framework layer (**Spring Boot, Quarkus, Micronaut, Helidon, Vert.x, Ktor**).
 
 
 
@@ -147,3 +140,56 @@ Below is a detailed comparison of commercial Cloud PaaS runtimes and Enterprise-
 | **[IBM WebSphere Liberty (Commercial Open Liberty)](https://ibm.com)** | **~$200B+ Public Market Cap** (NYSE: IBM) | 🔵 Enterprise-supported commercial edition of **Open Liberty** featuring InstantOn (CRIU checkpoint restore), Jakarta EE, and MicroProfile. | Jakarta EE 10/11, Eclipse MicroProfile, Spring Boot, Semeru Runtime OpenJ9, InstantOn | **VPC / Core-based** (Starts around **~$200–$450+/VPC/month**; enterprise hybrid cloud licensing) | **Permanent Free Tier**: **Open Liberty** upstream is 100% free & open-source + **IBM Cloud Lite** free tier |
 
 | **[Red Hat Build of Quarkus](https://redhat.com)** | **~$200B+ Parent Market Cap** (IBM subsidiary; Red Hat) | 🎩 Enterprise-hardened, FIPS-compliant distribution of **Quarkus** with long-term production support and OpenShift Serverless integration. | Quarkus, Eclipse MicroProfile, Jakarta EE, Camel Quarkus, Mandrel GraalVM Native | **Quote-based** (Included with Red Hat Runtimes / OpenShift subscriptions; per-core annual pricing) | **Permanent Free Tier**: **Red Hat Developer Subscription for Individuals** (free production-grade access) |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Category | Description & Key Capabilities |
+|:---|:---|:---|:---|
+| **[Spring Boot](https://github.com/spring-projects/spring-boot)** | <a href="https://github.com/spring-projects/spring-boot/stargazers"><img src="https://img.shields.io/github/stars/spring-projects/spring-boot?style=social&color=white" alt="Spring Boot Stars"/></a> | 🌱 Microservices Framework | De facto standard Java framework with auto-configuration, Virtual Threads, AOT native image support, and Actuator observability. |
+| **[GraalVM](https://github.com/oracle/graal)** | <a href="https://github.com/oracle/graal/stargazers"><img src="https://img.shields.io/github/stars/oracle/graal?style=social&color=white" alt="GraalVM Stars"/></a> | ⚡ AOT Native Compiler | High-performance polyglot VM and Ahead-of-Time native image compiler for sub-50ms Java microservice startup. |
+| **[Quarkus](https://github.com/quarkusio/quarkus)** | <a href="https://github.com/quarkusio/quarkus/stargazers"><img src="https://img.shields.io/github/stars/quarkusio/quarkus?style=social&color=white" alt="Quarkus Stars"/></a> | 🚀 Kubernetes-Native JVM | Supersonic Subatomic Java framework tailored for GraalVM & HotSpot with build-time DI and live coding. |
+| **[Eclipse Vert.x](https://github.com/eclipse-vertx/vert.x)** | <a href="https://github.com/eclipse-vertx/vert.x/stargazers"><img src="https://img.shields.io/github/stars/eclipse-vertx/vert.x?style=social&color=white" alt="Vert.x Stars"/></a> | ⚡ Reactive Toolkit | Event-driven, non-blocking, polyglot reactive toolkit for high-throughput, low-latency JVM microservices. |
+| **[Ktor](https://github.com/ktorio/ktor)** | <a href="https://github.com/ktorio/ktor/stargazers"><img src="https://img.shields.io/github/stars/ktorio/ktor?style=social&color=white" alt="Ktor Stars"/></a> | 🧩 Asynchronous Framework | Lightweight Kotlin/JVM framework by JetBrains for building asynchronous microservices and HTTP APIs. |
+| **[Resilience4j](https://github.com/resilience4j/resilience4j)** | <a href="https://github.com/resilience4j/resilience4j/stargazers"><img src="https://img.shields.io/github/stars/resilience4j/resilience4j?style=social&color=white" alt="Resilience4j Stars"/></a> | 🛡️ Fault Tolerance | Lightweight fault-tolerance library offering Circuit Breaker, Rate Limiter, Retry, and Bulkhead patterns. |
+| **[Dropwizard](https://github.com/dropwizard/dropwizard)** | <a href="https://github.com/dropwizard/dropwizard/stargazers"><img src="https://img.shields.io/github/stars/dropwizard/dropwizard?style=social&color=white" alt="Dropwizard Stars"/></a> | 🧙 Ops-Friendly Framework | Batteries-included Java framework bundling Jetty, Jersey, Jackson, and Metrics for production REST services. |
+| **[Testcontainers Java](https://github.com/testcontainers/testcontainers-java)** | <a href="https://github.com/testcontainers/testcontainers-java/stargazers"><img src="https://img.shields.io/github/stars/testcontainers/testcontainers-java?style=social&color=white" alt="Testcontainers Stars"/></a> | 🧪 Integration Testing | Ephemeral Docker container testing library for databases, Kafka, Redis, and cloud services in JUnit. |
+| **[Javalin](https://github.com/javalin/javalin)** | <a href="https://github.com/javalin/javalin/stargazers"><img src="https://img.shields.io/github/stars/javalin/javalin?style=social&color=white" alt="Javalin Stars"/></a> | 🪶 Lightweight Web | Simple, zero-magic Java & Kotlin web framework built on Jetty with OpenAPI and WebSockets support. |
+| **[Micronaut](https://github.com/micronaut-projects/micronaut-core)** | <a href="https://github.com/micronaut-projects/micronaut-core/stargazers"><img src="https://img.shields.io/github/stars/micronaut-projects/micronaut-core?style=social&color=white" alt="Micronaut Stars"/></a> | 🏗️ Compile-Time DI | Modern, reflection-free JVM framework with ahead-of-time dependency injection and fast serverless cold starts. |
+| **[Armeria](https://github.com/line/armeria)** | <a href="https://github.com/line/armeria/stargazers"><img src="https://img.shields.io/github/stars/line/armeria?style=social&color=white" alt="Armeria Stars"/></a> | 🌐 RPC / HTTP/2 | Netty-based microservice framework by LINE supporting gRPC, Thrift, HTTP/2, and REST simultaneously. |
+| **[Oracle Helidon](https://github.com/helidon-io/helidon)** | <a href="https://github.com/helidon-io/helidon/stargazers"><img src="https://img.shields.io/github/stars/helidon-io/helidon?style=social&color=white" alt="Helidon Stars"/></a> | 🏛️ Virtual-Thread Native | Cloud-native Java framework built from the ground up on Java Virtual Threads (Níma) and MicroProfile. |
+| **[Open Liberty](https://github.com/OpenLiberty/open-liberty)** | <a href="https://github.com/OpenLiberty/open-liberty/stargazers"><img src="https://img.shields.io/github/stars/OpenLiberty/open-liberty?style=social&color=white" alt="Open Liberty Stars"/></a> | 🔵 Jakarta EE & MicroProfile | Lightweight, composable enterprise Java runtime supporting Jakarta EE, MicroProfile, and InstantOn CRIU. |
+
+---
+
+## 📈 Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Native-Java-Microservices&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Native-Java-Microservices&type=Date" />
+ </picture>
+</a>
+
+---
+
+## 💖 Support
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub and sharing it with the Java & cloud-native community!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request to add new Cloud-Native Java Microservices frameworks, PaaS platforms, or tools.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, and market valuations are approximate and subject to change by respective vendors. Always verify current pricing on official vendor websites.
